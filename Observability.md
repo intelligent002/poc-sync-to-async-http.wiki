@@ -2,20 +2,20 @@ The REST service exposes the following **custom Prometheus metrics**, alongside 
 metrics** (e.g., goroutines, memory usage, HTTP request durations).
 Metrics are exposed at the default endpoint: `http://localhost:3000/metrics`
 
-### Counters
+# Counters
 
 | Metric Name          | Description                         |
 |----------------------|-------------------------------------|
 | `rest_success_total` | Total number of successful requests |
 | `rest_failure_total` | Total number of failed requests     |
 
-### Gauges
+# Gauges
 
 | Metric Name         | Description                                                   |
 |---------------------|---------------------------------------------------------------|
 | `rest_queued_count` | Queue size gauge, updated every 30s. Similar across replicas. |
 
-### Histograms
+# Histograms
 
 | Metric Name                              | Description                                                   |
 |------------------------------------------|---------------------------------------------------------------|
