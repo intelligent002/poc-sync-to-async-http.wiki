@@ -1,4 +1,4 @@
-### Requirements
+## Requirements
 
 - Docker + Docker Swarm
 - Internet access to pull docker base images:
