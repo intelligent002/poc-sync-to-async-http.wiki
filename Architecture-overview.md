@@ -1,6 +1,6 @@
 ![Sync-to-Async Flow](https://raw.githubusercontent.com/intelligent002/sync-to-async/refs/heads/main/charts/flow.png)
 
-### Flow Summary
+## Flow Summary
 
 1. **Client** sends a request via **Balancer** to a **REST** instance.
 2. **REST** pushes a job into a **Queue** and waits for a response.
