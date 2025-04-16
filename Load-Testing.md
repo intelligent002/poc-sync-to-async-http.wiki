@@ -50,7 +50,7 @@ If you want to load test the REST service from a different host (not in the Dock
 
 > To use the external IP or DNS name of the REST host, replace HOSTNAME with that external address.
 
-## 🐧 Linux/macOS from external machine:
+## 🐧 Linux / macOS from external machine:
 
 ```bash
 docker run --rm --network sync-to-async -v "${PWD}/jmeter:/jmeter" -w /jmeter justb4/jmeter -n -t test.jmx -l results-5.jtl -JHOSTNAME=192.168.100.25 -JTHREADS=5 -JDURATION=300 -e -o out-5
