@@ -121,7 +121,7 @@ datasource ID.
 > 📌 Note: Grafana performs several internal migrations and provisioning tasks on first startup. Please allow a few
 > minutes for it to fully initialize before accessing the dashboard.
 
-# Traefik
+## Traefik
 
 * **GUI:** http://localhost:8080
 * **Credentials:** none
