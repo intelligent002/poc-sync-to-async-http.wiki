@@ -13,7 +13,7 @@
 Prometheus requires **DNS-based service discovery** (e.g. `tasks.rest`) to scrape metrics from all REST replicas. This
 feature is **not supported** in Docker Compose. Swarm also simplifies multi-replica networking and Traefik routing.
 
-### Prometheus config snippet:
+**Prometheus config snippet:**
 
 ```yaml
   - job_name: 'rest'
