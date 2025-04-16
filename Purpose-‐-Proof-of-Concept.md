@@ -13,13 +13,13 @@ To overcome these issues, this pattern introduces a **centralized queue** betwee
 decouples request handling from processing, allowing elastic scaling, fine-grained control and robust fault tolerance —
 all while maintaining a synchronous API surface.
 
-## Core Components
+# Core Components
 
 1. **Scalable REST API layer** – Accepts requests and holds client connections while awaiting results.
 2. **Centralized queue** – Stores jobs, supports backpressure and allows prioritization (in future iterations).
 3. **Scalable Workers layer** – Consumes and processes jobs asynchronously, independent of client connections.
 
-## Benefits
+# Benefits
 
 - **Buffering Under Pressure** – Queue absorbs spikes, preserving responsiveness.
 - **Optimized Load Distribution** – Short tasks can bypass long ones.
