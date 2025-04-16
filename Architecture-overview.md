@@ -1,6 +1,6 @@
 ![Sync-to-Async Flow](https://raw.githubusercontent.com/intelligent002/sync-to-async/refs/heads/main/charts/flow.png)
 
-## Flow Summary
+# Flow Summary
 
 1. **Client** sends a request via **Balancer** to a **REST** instance.
 2. **REST** pushes a job into a **Queue** and waits for a response.
@@ -9,15 +9,15 @@
 
 > The system is backend-agnostic and supports queue implementations like Redis, Kafka, RabbitMQ, etc.
 
-## Implementation Details
+# Implementation Details
 
-### REST API – Go
+## REST API – Go
 
 The REST service is built in **Go**, utilizing goroutines and non-blocking I/O to efficiently hold thousands of
 simultaneous connections. This enables REST instances to serve as "connection waiters" while the actual work is
 offloaded.
 
-### Queue – Redis
+## Queue – Redis
 
 This PoC uses **Redis Lists** for simplicity and performance. Core operations:
 
@@ -33,7 +33,7 @@ Each result key has a **TTL** (default: 1 hour) to prevent memory leaks in case 
 > - **RabbitMQ** (`correlation_id`)
 > - **Amazon SQS**, **NATS**, etc.
 
-### Redis Job Flow
+## Redis Job Flow
 
 | Action                         | Redis Command                          | Key Pattern                   |
 |--------------------------------|----------------------------------------|-------------------------------|
