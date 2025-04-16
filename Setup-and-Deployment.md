@@ -1,4 +1,4 @@
-## Requirements
+# Requirements
 
 - Docker + Docker Swarm
 - Internet access to pull docker base images:
@@ -8,12 +8,12 @@
     - `prom/prometheus:v2.53.4` – metrics collection
     - `grafana/grafana:11.6.0` – metrics visualization
 
-### Why Docker Swarm?
+## Why Docker Swarm?
 
 Prometheus requires **DNS-based service discovery** (e.g. `tasks.rest`) to scrape metrics from all REST replicas. This
 feature is **not supported** in Docker Compose. Swarm also simplifies multi-replica networking and Traefik routing.
 
-#### Prometheus config snippet:
+### Prometheus config snippet:
 
 ```yaml
   - job_name: 'rest'
